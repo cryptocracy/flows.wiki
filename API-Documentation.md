@@ -16,8 +16,6 @@ All parameters to determine the calls intent are defined in the payload, which i
   "typ": "JWT"
 }
 ```
-Need a quick and easy JWT debugger? [JWT.io](https://jwt.io/)
-
 
 ***
 ### GET Account Deposit Address
@@ -250,3 +248,5 @@ Need more info about the preferred node underlying components?
 * [Blockstack](https://blockstack.org)
 * [Node-Red](https://nodered.org)
 * [Redis](https://redis.io/)
+
+Need a quick and easy JWT debugger? [JWT.io](https://jwt.io/)
