@@ -1,6 +1,6 @@
 API version (1.0.1)
 
-Need more info about the Preferred Servers components?
+Need more info about the Preferred node components?
 
 * [Blockstack](https://blockstack.org)
 * [Node-Red](https://nodered.org)
