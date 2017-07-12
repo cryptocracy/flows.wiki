@@ -243,7 +243,7 @@ Endpoint: `/get?jwt=encodedheader.encodedpayload.signature`
 ```
 
 ***
-Need more info about the preferred node underlying components?
+Need more info about the preferred nodes underlying components?
 
 * [Blockstack](https://blockstack.org)
 * [Node-Red](https://nodered.org)
