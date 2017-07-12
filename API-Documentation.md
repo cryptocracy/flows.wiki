@@ -1,11 +1,4 @@
 API version (1.0.1)
-
-Need more info about the Preferred node components?
-
-* [Blockstack](https://blockstack.org)
-* [Node-Red](https://nodered.org)
-* [Redis](https://redis.io/)
-
 ***
 
 ***End Points***
@@ -250,3 +243,10 @@ Endpoint: `/get?jwt=encodedheader.encodedpayload.signature`
   "id": "pr01-3d279xmacdklazzj2vfyvd90.id"
 }
 ```
+
+***
+Need more info about the preferred node underlying components?
+
+* [Blockstack](https://blockstack.org)
+* [Node-Red](https://nodered.org)
+* [Redis](https://redis.io/)
