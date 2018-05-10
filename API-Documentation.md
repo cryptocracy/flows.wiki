@@ -101,7 +101,7 @@ Endpoint: `/get?jwt=encodedheader.encodedpayload.signature`
 (warning: nonalpha and nonbeta versions of Souq, will have `Project` names that do not include a `pr01-` prefix, and will live in a different namespace then the `.id`)
 
 ***
-### GET Price Estimate of Project by Name
+### GET Price Estimate of Project by ID
 Endpoint: `/get?jwt=encodedheader.encodedpayload.signature`
 
 **sample payload to encode:**
@@ -144,7 +144,7 @@ Endpoint: `/get?jwt=encodedheader.encodedpayload.signature`
 ```
 
 ***
-### POST New Project Name
+### POST New Project
 Endpoint: `/post?jwt=encodedheader.encodedpayload.signature`
 
 ***sample payload to encode***
