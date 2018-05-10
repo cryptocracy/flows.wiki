@@ -1,11 +1,11 @@
-API version (1.0.1)
+API version (1.1.96)
 ***
 
 ***End Points***
 
 All parameters to determine the calls intent are defined in the payload, which is encoded with a JWT secret
 
-`/get?jwt=encodedheader.encodedpayload.signature` (GETs)
+`/get?jwt=encodedheader.encodedpayload.signature`  (GETs)
 
 `/post?jwt=encodedheader.encodedpayload.signature` (POSTs)
 
@@ -172,8 +172,9 @@ Endpoint: `/post?jwt=encodedheader.encodedpayload.signature`
 
    },
    "project":{
-      "category":"Road Repair: Contract",
-      "type":"contract",
+      "category":"Roads",
+      "type":"donation",
+      "stage": "In Progress",
       "detail":"We need to fix the pot hole on 1st street",
       "title":"fix_pothole_on_1st_st"
    },
@@ -229,15 +230,16 @@ Endpoint: `/get?jwt=encodedheader.encodedpayload.signature`
 
   },
   "project": {
-    "category": "Road Repair: Contract",
-    "type": "contract",
+    "category": "Roads",
+    "type": "donation",
+    "stage": "In Progress",
     "detail": "We need to fix the pot hole on 1st street",
     "title": "fix_pothole_on_1st_st"
   },
   "image": {
     "url": "https://github.com/cryptocracy/images/blob/master/sample_pothole.jpg"
   },
-  "v": "1.0.1",
+  "v": "1.1.96",
   "id": "pr01-3d279xmacdklazzj2vfyvd90.id"
 }
 ```
