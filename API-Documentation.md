@@ -244,6 +244,7 @@ Endpoint: `/get?jwt=encodedheader.encodedpayload.signature`
 }
 ```
 
+***
 ### GET List of Projects by Proximity 
 Endpoint: `/get?jwt=encodedheader.encodedpayload.signature`
 
