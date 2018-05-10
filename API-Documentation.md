@@ -196,7 +196,7 @@ Endpoint: `/post?jwt=encodedheader.encodedpayload.signature`
 ```
 
 ***
-### GET Project Details by Name
+### GET Project Details by Registered ID
 Endpoint: `/get?jwt=encodedheader.encodedpayload.signature`
 
 ***sample payload to encode***
@@ -242,4 +242,43 @@ Endpoint: `/get?jwt=encodedheader.encodedpayload.signature`
   "v": "1.1.96",
   "id": "pr01-3d279xmacdklazzj2vfyvd90.id"
 }
+```
+
+### GET List of Projects by Proximity 
+Endpoint: `/get?jwt=encodedheader.encodedpayload.signature`
+
+***sample payload to encode***
+```
+{
+  "method": "get",
+  "request": "search",
+  "search": "proximity",
+  "longitude": -113.3777907,
+  "latitude": 32.9313444,
+  "distance": 2000,
+  "unittype": "km",
+  "admin": true
+}
+```
+
+***sample successful response***
+```
+[
+  [
+    "pr01-mdf9kesl9v92lclivkrfcgt1.id",
+    "409.5664"
+  ],
+  [
+    "pr01-0hqqjxzz4fon8v0sa6xdnxja.id",
+    "1414.4784"
+  ],
+  [
+    "pr01-3d279xmacdklazzj2vfyvd90.id",
+    "1415.3619"
+  ],
+  [
+    "pr01-33u8oz9a3n5wu6pomej9s39r.id",
+    "1612.7078"
+  ]
+]
 ```
