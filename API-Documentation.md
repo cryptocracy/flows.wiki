@@ -181,7 +181,7 @@ Endpoint: `/post?jwt=encodedheader.encodedpayload.signature`
    "image":{
       "url":"github.com/cryptocracy/images/blob/master/sample_pothole.jpg"
    },
-   "v":"1.0.1",
+   "v":"1.1.96",
    "id":"pr01-3d279xmacdklazzj2vfyvd90.id"
 }
 ```
