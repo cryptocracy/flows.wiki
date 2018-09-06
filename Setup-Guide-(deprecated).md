@@ -1,4 +1,4 @@
-## Deprecated
+## (Closed Beta is now over, this repo is deprecated)
 
 Welcome to the Preferred Server Setup Guide.
 
