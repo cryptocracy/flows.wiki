@@ -1,4 +1,4 @@
-## Closed Beta is Over, stay tuned for the Souq dApp coming soon. This is deprecated since Souq no longer requires users to spin up their own full node.
+## (Closed Beta is now over, this repo is deprecated)
 
 API version (1.1.96)
 ***
