@@ -1,9 +1,17 @@
-# Souq and a Preferred Server
-Application Overview
+# Souq and a Preferred Server 
 
-1. [Install/Configure/Run a Preferred Node](https://github.com/cryptocracy/flows)
-2. [Install/Configure/Use the Mobile App](https://github.com/cryptocracy/souq) (Source)
-   1. Android
-   2. iOS
+## (Closed Beta is now over, this repo basically deprecated now) 
 
-[API Documentation](https://github.com/cryptocracy/flows/wiki/API-Documentation)
+The Souq Production dApp is coming soon:
+   1. Browser 
+   2. Android
+   3. iOS
+
+
+***
+
+old links:
+
+~~[Install/Configure/Run a Preferred Node](https://github.com/cryptocracy/flows)~~ (deprecated) 
+
+~~[API Documentation](https://github.com/cryptocracy/flows/wiki/API-Documentation)~~ (deprecated) 
